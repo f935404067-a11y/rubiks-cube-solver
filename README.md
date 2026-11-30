@@ -1,5 +1,9 @@
 # Rubik's Cube solver — make.fun bounty rubiks-cube-solver-01-run-20261129
 
+[![make.fun · rubiks-cube-solver-01-run-20261129](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/f935404067-a11y/rubiks-cube-solver/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/f935404067-a11y/rubiks-cube-solver/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+
 Kociemba two-phase solver with a multi-orientation, node-budgeted search for short
 solutions. Practice score **684,838 / 1,000,000** (house baseline two-phase 1.0.0:
 564,967 on the same practice set) — mean solution length 19.1 moves vs 21.8.
